@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AQUARIA | Marine Species</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bubbles">
+        <span></span><span></span><span></span>
+        <span></span><span></span><span></span>
+        <span></span><span></span>
+    </div>
+
+    <header>
+        <a href="index.html" class="logo"><img src="Colourful Underwater Bubble Emblem.png" alt="Aquaria Logo">
+            AQUARIA<span>°</span></a>
+
+        <nav>
+            <a class="active" href="index.html">Home</a>
+            <a href="species.html">Species</a>
+            <a href="ocean-life.html">Ocean Life</a>
+        </nav>
+
+        <a href="species.html" class="nav-btn">Explore Ocean</a>
+    </header>
+
+    <section class="page-banner">
+        <span class="small-heading">EXPLORE MARINE BIODIVERSITY</span>
+        <h1>Meet The Ocean <span>Species</span></h1>
+        <p>Discover their characteristics, habitats, diets, and amazing abilities.</p>
+    </section>
+
+    <section class="section species-section">
+
+        <div class="search-area">
+            <input type="text" id="searchInput"
+                   placeholder="Search marine species...">
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="All">All</button>
+                <button class="filter-btn" data-category="Mammal">Mammals</button>
+                <button class="filter-btn" data-category="Fish">Fish</button>
+                <button class="filter-btn" data-category="Reptile">Reptiles</button>
+                <button class="filter-btn" data-category="Invertebrate">Invertebrates</button>
+            </div>
+        </div>
+
+        <div class="species-grid" id="speciesGrid"></div>
+
+        <p id="noResults" class="no-results" hidden>
+            No species found. Try another search.
+        </p>
+
+    </section>
+
+    <div class="modal" id="speciesModal">
+        <div class="modal-content">
+            <button id="closeModal" class="close-modal">×</button>
+            <img id="modalImage" src="" alt="Marine species">
+            <span class="small-heading" id="modalCategory"></span>
+            <h2 id="modalName"></h2>
+            <p class="scientific-name" id="modalScientific"></p>
+
+            <div class="modal-details">
+                <p><strong>Habitat:</strong> <span id="modalHabitat"></span></p>
+                <p><strong>Diet:</strong> <span id="modalDiet"></span></p>
+                <p><strong>Size:</strong> <span id="modalSize"></span></p>
+                <p><strong>Lifespan:</strong> <span id="modalLifespan"></span></p>
+                <p><strong>Conservation:</strong> <span id="modalStatus"></span></p>
+            </div>
+
+            <h3>About this species</h3>
+            <p id="modalDescription"></p>
+
+            <h3>Interesting Fact</h3>
+            <p id="modalFact"></p>
+        </div>
+    </div>
+
+    <footer>
+    <h2 class="footer-logo">
+        <img src="Colourful Underwater Bubble Emblem.png" alt="Aquaria Logo">
+        AQUARIA <span>°</span>
+    </h2>
+
+    <p>Explore. Discover. Protect.</p>
+    <p>© 2026 AQUARIA | The Underwater World</p>
+</footer>
+    <script src="species.js"></script>
+</body>
+</html>
